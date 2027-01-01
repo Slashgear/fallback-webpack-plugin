@@ -32,3 +32,7 @@ module.exports = {
   ],
 };
 ```
+
+## License
+
+[MIT](LICENSE) © [Antoine Caron](https://github.com/Slashgear)
